@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> ESP32 fakes a vulnerable Telnet/HTTP login and logs attacker attempts.
+> ESP32 IoT security project (Arduino/C++): ESP32 fakes a vulnerable Telnet/HTTP login and logs attacker attempts
 
 An **ESP32 IoT security** project focused on threat intelligence, attacker analysis. authorized use only.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
@@ -53,8 +53,13 @@ IoT-Honeypot/
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+IoT Honeypot Node · ESP32 · ESP32 · Threat intelligence, attacker analysis. Authorized use only. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `honeypot`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `ble` `honeypot` `authentication`
 
 ---
 
