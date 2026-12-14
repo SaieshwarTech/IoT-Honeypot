@@ -1,0 +1,13 @@
+IoT Honeypot Node
+=================
+
+   +-----------------+     +-------------------+     +------------------+
+   | Attacker probes | --> |      ESP32        | --> | Attempt log -> D |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
