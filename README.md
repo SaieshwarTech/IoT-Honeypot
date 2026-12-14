@@ -2,7 +2,7 @@
 
 [![Platform](https://img.shields.io/badge/platform-ESP32-blue.svg)](https://www.espressif.com/en/products/socs/esp32)
 [![Language](https://img.shields.io/badge/language-C%2B%2B%20(Arduino)-orange.svg)](https://www.arduino.cc/)
-[![Level](https://img.shields.io/badge/level-Advanced-green.svg)](#)
+[![Level](https://img.shields.io/badge/level-Beginner-green.svg)](#)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
@@ -26,17 +26,17 @@ Threat intelligence, attacker analysis. Authorized use only.
 
 ```mermaid
 flowchart LR
-    A["Attacker probes<br/>(Input)"] --> B["ESP32<br/>(Controller)"]
-    B --> C["Attempt log to Dashboard<br/>(Output)"]
-    B --> D["Wi-Fi / TLS / MQTT"]
-    D --> E["Backend (Node/Express)"]
-    E --> F[("MongoDB")]
-    F --> G["Dashboard"]
+    A[Input: Attacker probes] --> B[Controller: ESP32]
+    B --> C[Output: Signed / encrypted telemetry]
+    B --> D[Wi-Fi, TLS, MQTT]
+    D --> E[Backend: Node + Express]
+    E --> F[(MongoDB)]
+    F --> G[Dashboard]
 ```
 
 ## Project Structure
 ```
-08-IoT-Honeypot/
+IoT-Honeypot/
 ├── main.ino       # ESP32 starter firmware
 ├── diagram.txt    # ASCII block / wiring diagram
 └── README.md      # this file
@@ -59,7 +59,11 @@ flowchart LR
 ---
 
 ### Author
-**Saieshwar** · [SaieshwarTech](https://github.com/SaieshwarTech)
+**Saieshwar**
+
+- GitHub: [SaieshwarTech](https://github.com/SaieshwarTech)
+- LinkedIn: [saieshwarrr](https://in.linkedin.com/in/saieshwarrr)
+- Instagram: [m.saieshwarr](https://www.instagram.com/m.saieshwarr/)
 
 ### License
 Released under the **MIT License** — see [LICENSE](LICENSE). © 2026 Saieshwar.
